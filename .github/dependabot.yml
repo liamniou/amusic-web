@@ -1,21 +1,29 @@
 version: 2
 updates:
   - package-ecosystem: "docker"
+    assignees:
+      - "liamniou"
     directory: "/"
     schedule:
       interval: "weekly"
       day: "monday"
   - package-ecosystem: "pip"
+    assignees:
+      - "liamniou"
     directory: "/"
     schedule:
       interval: "weekly"
       day: "monday"
   - package-ecosystem: "gitsubmodule"
+    assignees:
+      - "liamniou"
     directory: "/"
     schedule:
       interval: "weekly"
       day: "monday"
   - package-ecosystem: "github-actions"
+    assignees:
+      - "liamniou"
     directory: "/"
     schedule:
       interval: "monthly"
